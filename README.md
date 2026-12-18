@@ -160,6 +160,18 @@ If you hit a failure where the envelope didn't help; vague hint, wrong suggestio
 
 ## Quick start
 
+### Managed Amazon Ads (browser OAuth)
+
+Use [Managed Amazon Ads](https://www.kuudo.com/docs/managed-mcp/amazon-ads/) to manage campaigns, generate performance reports, and run Amazon Marketing Cloud (AMC) queries.
+
+1. Check that your Kuudo organization has an Amazon Ads authorization for the right region. If needed, go to **Authorizations → Connect Amazon → Amazon Ads**, select the region, and complete Amazon’s consent flow. This is separate from signing in to Kuudo.
+2. Add `https://ads.kuudo.com/mcp` as a Streamable HTTP connector in an MCP client that supports browser OAuth. Sign in to Kuudo, choose that organization, and approve access. The client manages the token; no API key is needed.
+3. Ask “List the Amazon Ads profiles I can access.” Verify the account, marketplace, and profile before making changes.
+
+### Private deployment
+
+For an existing private server, select `https://{HOSTNAME}/mcp` in the MCP Registry and supply the hostname and bearer token from your operator. To run your own server, follow the steps below.
+
 **Prerequisites:** [Docker](https://docs.docker.com/get-started/) (recommended), Python 3.10+ if you run from source, and [Amazon Ads API access](https://advertising.amazon.com/API/docs/en-us/guides/get-started/overview) (your own developer app or a partner such as Openbridge).
 
 1. `git clone https://github.com/KuudoAI/amazon-ads-mcp.git && cd amazon-ads-mcp`
