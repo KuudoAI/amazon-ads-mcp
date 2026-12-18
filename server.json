@@ -4,7 +4,7 @@
   "title": "Amazon Ads",
   "description": "Manage Amazon Ads campaigns, pull reports and run AMC queries. Browser OAuth or self-hosted.",
   "websiteUrl": "https://www.kuudo.com/docs/managed-mcp/amazon-ads/",
-  "version": "0.3.33",
+  "version": "0.3.34",
   "repository": {
     "url": "https://github.com/KuudoAI/amazon-ads-mcp",
     "source": "github"
