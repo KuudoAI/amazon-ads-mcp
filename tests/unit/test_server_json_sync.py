@@ -59,24 +59,24 @@ def test_sync_server_json_script_exists():
     assert SYNC_SCRIPT.exists()
 
 
-def test_server_json_advertises_streamable_http_remote_transport():
-    """The registry metadata should expose the supported HTTP MCP endpoint."""
+def test_managed_remote_allows_oauth_discovery_without_credentials() -> None:
     data = _server_json()
+    assert data["websiteUrl"] == "https://www.kuudo.com/docs/managed-mcp/amazon-ads/"
+    assert data["remotes"][0] == {
+        "type": "streamable-http",
+        "url": "https://ads.kuudo.com/mcp",
+    }
 
-    remotes = data.get("remotes", [])
+
+def test_private_remote_requires_hostname_and_secret_bearer_token() -> None:
     remote = next(
         remote
-        for remote in remotes
-        if remote["type"] == "streamable-http" and remote["url"].endswith("/mcp")
+        for remote in _server_json()["remotes"]
+        if remote["url"] == "https://{HOSTNAME}/mcp"
     )
 
-    assert remote["url"] == "https://{HOSTNAME}/mcp"
+    assert remote["type"] == "streamable-http"
     assert remote["variables"]["HOSTNAME"]["isRequired"] is True
-
-
-def test_server_json_remote_uses_client_supplied_bearer_auth():
-    data = _server_json()
-    remote = data["remotes"][0]
     authorization = next(
         header for header in remote["headers"] if header["name"] == "Authorization"
     )
