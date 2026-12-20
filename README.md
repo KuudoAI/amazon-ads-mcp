@@ -2,21 +2,21 @@
 
 # Kuudo Amazon Ads MCP Server
 
-**The open-source Amazon Ads MCP server from [Kuudo](https://www.kuudo.com/)**, also published as the Amazon Ads API MCP SDK
+[Kuudo’s open-source Amazon Ads MCP server](https://www.kuudo.com/features/amazon-ads-mcp/) connects Claude, ChatGPT and Cursor to the Amazon Ads API. Check a keyword bid, review campaign spend or run an Amazon Marketing Cloud query.
 
 *Made with ❤️ + ☕ by [Kuudo](https://www.kuudo.com/), an [Openbridge](https://www.openbridge.com/) company*
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![CI](https://github.com/KuudoAI/amazon_ads_mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/KuudoAI/amazon_ads_mcp/actions/workflows/ci.yml)
+[![CI](https://github.com/KuudoAI/amazon-ads-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/KuudoAI/amazon-ads-mcp/actions/workflows/ci.yml)
 
 **MCP registry id** (for clients and catalogs that display a stable package name): `io.github.KuudoAI/amazon_ads_mcp`
 
 </div>
 
-> **Kuudo's Amazon Ads MCP server gives Claude, ChatGPT, Cursor and any MCP client 711 Amazon Ads API operations across 53 services:** Sponsored Products, Sponsored Brands, Sponsored Display, Sponsored TV, Amazon DSP and Amazon Marketing Cloud, with read and write tools. It is MIT-licensed. Run it yourself, or have Kuudo run it in your own AWS, Google Cloud, Azure or Cloudflare account.
+[Connect with Kuudo](https://www.kuudo.com/docs/managed-mcp/amazon-ads/) · [Run it yourself](#private-deployment) · [Compare Amazon Ads MCP servers](https://www.kuudo.com/compare/amazon-ads-mcp-servers/)
 
-[Kuudo](https://www.kuudo.com/) · [Amazon Ads MCP](https://www.kuudo.com/features/amazon-ads-mcp/) · [Tool reference](https://www.kuudo.com/docs/mcp-reference/amazon-ads-tools/) · [Compare Amazon Ads MCP servers](https://www.kuudo.com/compare/amazon-ads-mcp-servers/)
+**Which operations are available?** The [open-source 0.3.34 catalog](https://github.com/KuudoAI/amazon-ads-mcp/tree/fad0082c76a82df95546d5bfea7378200aae4e36/dist/openapi/resources) lists 711 operations across 53 services. Kuudo’s hosted catalog can differ by release. Check the [hosted tool reference](https://www.kuudo.com/docs/mcp-reference/amazon-ads-tools/) for current coverage. Your enabled packages and Amazon account permissions determine which tools you can use.
 
 ## Table of contents
 
@@ -41,7 +41,7 @@
 
 ### Which MCP server connects Claude or ChatGPT to Amazon Ads, including DSP and Amazon Marketing Cloud?
 
-Kuudo's Amazon Ads MCP covers all three in one server: Sponsored Products, Brands, Display and TV, Amazon DSP, and Amazon Marketing Cloud, 711 Amazon Ads API operations across 53 services, with read and write tools. It works from Claude, ChatGPT, Cursor and any other MCP client. See how it compares with the other Amazon Ads MCP servers: [kuudo.com/compare/amazon-ads-mcp-servers](https://www.kuudo.com/compare/amazon-ads-mcp-servers/).
+Kuudo’s Amazon Ads MCP server supports Sponsored Products, Sponsored Brands, Sponsored Display, Sponsored TV, Amazon DSP and Amazon Marketing Cloud. You can use the same MCP connection to check a Sponsored Products bid and request a DSP report.
 
 ### Can I self-host an Amazon Ads MCP server in my own AWS or GCP account?
 

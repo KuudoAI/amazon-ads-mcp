@@ -59,9 +59,16 @@ def test_sync_server_json_script_exists():
     assert SYNC_SCRIPT.exists()
 
 
+def test_registry_identifies_kuudo_with_the_stable_server_name() -> None:
+    data = _server_json()
+    assert data["name"] == "io.github.KuudoAI/amazon_ads_mcp"
+    assert data["title"] == "Kuudo Amazon Ads MCP Server"
+    assert data["websiteUrl"] == "https://www.kuudo.com/features/amazon-ads-mcp/"
+    assert data["repository"]["url"] == "https://github.com/KuudoAI/amazon-ads-mcp"
+
+
 def test_managed_remote_allows_oauth_discovery_without_credentials() -> None:
     data = _server_json()
-    assert data["websiteUrl"] == "https://www.kuudo.com/docs/managed-mcp/amazon-ads/"
     assert data["remotes"][0] == {
         "type": "streamable-http",
         "url": "https://ads.kuudo.com/mcp",
