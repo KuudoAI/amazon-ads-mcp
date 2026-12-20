@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.KuudoAI/amazon_ads_mcp",
-  "title": "Amazon Ads",
+  "title": "Kuudo Amazon Ads MCP Server",
   "description": "Manage Amazon Ads campaigns, pull reports and run AMC queries. Browser OAuth or self-hosted.",
-  "websiteUrl": "https://www.kuudo.com/docs/managed-mcp/amazon-ads/",
+  "websiteUrl": "https://www.kuudo.com/features/amazon-ads-mcp/",
   "version": "0.3.34",
   "repository": {
     "url": "https://github.com/KuudoAI/amazon-ads-mcp",
